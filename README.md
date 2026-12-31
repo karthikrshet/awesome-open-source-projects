@@ -120,6 +120,9 @@ The [contributing guide](CONTRIBUTING.md) has all categories, the rules, and the
 
 Other curated lists from the same maintainer:
 
+- [awesome-local-emulators](https://github.com/karthikrshet/awesome-local-emulators) - Tools that run clouds, databases, payments and AI APIs on your own machine.
+- [awesome-final-year-projects](https://github.com/karthikrshet/awesome-final-year-projects) - Projects that computer science students can run, study and build on.
+- [awesome-indian-language-ai](https://github.com/karthikrshet/awesome-indian-language-ai) - Speech, translation and language model tools for Indian languages.
 - [awesome-mcp-security](https://github.com/karthikrshet/awesome-mcp-security) - Scanners, gateways, guardrails and sandboxes for MCP servers and AI agents.
 - [awesome-ai-agent-reliability](https://github.com/karthikrshet/awesome-ai-agent-reliability) - Durable execution, evals, benchmarks and tracing for AI agents.
 - [awesome-claude-skills](https://github.com/karthikrshet/awesome-claude-skills) - Skills and plugins for Claude.
