@@ -1,0 +1,6 @@
+{
+  "repo": "karthikrshet/payment-gateway",
+  "description": "Small simulated payment gateway to learn from, with PostgreSQL, signed webhooks and a React dashboard.",
+  "category": "payments-and-finance",
+  "added_by": "karthikrshet"
+}

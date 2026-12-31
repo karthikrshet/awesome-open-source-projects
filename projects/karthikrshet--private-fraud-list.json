@@ -1,0 +1,9 @@
+{
+  "repo": "karthikrshet/private-fraud-list",
+  "description": "Lets companies check an account against a shared fraud list without anyone learning which account it was.",
+  "category": "security-and-privacy",
+  "added_by": "karthikrshet",
+  "looking_for": [
+    "contributors"
+  ]
+}

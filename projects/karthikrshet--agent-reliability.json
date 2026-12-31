@@ -1,0 +1,9 @@
+{
+  "repo": "karthikrshet/agent-reliability",
+  "description": "Test lab that gives an AI agent broken tools, lost answers and hostile messages, then checks what it did.",
+  "category": "ai-agents",
+  "added_by": "karthikrshet",
+  "looking_for": [
+    "contributors"
+  ]
+}

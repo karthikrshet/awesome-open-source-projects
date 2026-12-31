@@ -1,0 +1,9 @@
+{
+  "repo": "karthikrshet/x-agent-kit",
+  "description": "Turns commits, releases and notes into posts for X, and publishes them with the AI model you choose.",
+  "category": "ai-agents",
+  "added_by": "karthikrshet",
+  "looking_for": [
+    "contributors"
+  ]
+}

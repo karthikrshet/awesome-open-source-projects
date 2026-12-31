@@ -1,0 +1,9 @@
+{
+  "repo": "karthikrshet/NVIDIA-Agent-Doctor",
+  "description": "Independent command line tool that checks what an NVIDIA AI machine can run and what is misconfigured.",
+  "category": "developer-tools",
+  "added_by": "karthikrshet",
+  "looking_for": [
+    "contributors"
+  ]
+}

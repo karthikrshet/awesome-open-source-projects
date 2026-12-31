@@ -1,0 +1,9 @@
+{
+  "repo": "karthikrshet/localpay",
+  "description": "Local emulator of the Razorpay API with a test checkout, signed webhooks and failure scenarios.",
+  "category": "payments-and-finance",
+  "added_by": "karthikrshet",
+  "looking_for": [
+    "contributors"
+  ]
+}

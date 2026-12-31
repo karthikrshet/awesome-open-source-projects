@@ -1,0 +1,9 @@
+{
+  "repo": "karthikrshet/payout-seal",
+  "description": "Seals a payout file at approval and refuses the release if an account, amount or name changes later.",
+  "category": "security-and-privacy",
+  "added_by": "karthikrshet",
+  "looking_for": [
+    "contributors"
+  ]
+}

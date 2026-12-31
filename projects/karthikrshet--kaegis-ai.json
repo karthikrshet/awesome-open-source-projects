@@ -1,0 +1,9 @@
+{
+  "repo": "karthikrshet/kaegis-ai",
+  "description": "Gateway between your app and an LLM that hides personal data, stops leaked secrets and keeps a budget.",
+  "category": "security-and-privacy",
+  "added_by": "karthikrshet",
+  "looking_for": [
+    "contributors"
+  ]
+}

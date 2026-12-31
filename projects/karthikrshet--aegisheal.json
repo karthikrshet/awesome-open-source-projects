@@ -1,0 +1,9 @@
+{
+  "repo": "karthikrshet/aegisheal",
+  "description": "Watches running services, finds the cause of a failure with an AI agent and runs a predefined recovery.",
+  "category": "ai-agents",
+  "added_by": "karthikrshet",
+  "looking_for": [
+    "contributors"
+  ]
+}

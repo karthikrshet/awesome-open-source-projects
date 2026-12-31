@@ -1,0 +1,9 @@
+{
+  "repo": "karthikrshet/passkey-payments",
+  "description": "Approves a payment with a passkey that is tied to the exact amount and payee.",
+  "category": "security-and-privacy",
+  "added_by": "karthikrshet",
+  "looking_for": [
+    "contributors"
+  ]
+}
