@@ -47,7 +47,7 @@ Open source projects by [Karthik Rajesh Shet](https://github.com/karthikrshet) a
 - [InvarPay](https://github.com/karthikrshet/InvarPay) - Server between a shop and its payment gateway that finds out what happened when a payment timed out. **Looking for:** contributors.
 - [localpay](https://github.com/karthikrshet/localpay) - Local emulator of the Razorpay API with a test checkout, signed webhooks and failure scenarios. **Looking for:** contributors.
 - [payment-gateway](https://github.com/karthikrshet/payment-gateway) - Small simulated payment gateway to learn from, with PostgreSQL, signed webhooks and a React dashboard.
-- [SandPay](https://github.com/karthikrshet/SandPay) - Runs 15 payment gateways on localhost, from Razorpay and PhonePe to Stripe, for testing without keys. **Looking for:** contributors.
+- [SandPay](https://github.com/karthikrshet/SandPay) - Runs 15 payment gateways on localhost, from Razorpay and PhonePe to Stripe, for testing without keys. **Looking for:** contributors, testers, feedback.
 - [trailcut](https://github.com/karthikrshet/trailcut) - Reads an Indian mutual fund statement and plans the switch from Regular to Direct plans with tax in mind. **Looking for:** contributors.
 
 ### Security and Privacy
