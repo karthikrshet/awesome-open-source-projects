@@ -1,7 +1,10 @@
 import datetime as dt
+import io
 import sys
 import unittest
+import urllib.error
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import catalog  # noqa: E402
@@ -91,6 +94,28 @@ class Build(unittest.TestCase):
         entries, found = catalog.load(catalog.ROOT)
         self.assertEqual(found, [])
         self.assertTrue(entries)
+
+
+class Fetch(unittest.TestCase):
+    def fetch(self, *answers):
+        with mock.patch.object(catalog.urllib.request, "urlopen", side_effect=answers) as opened, mock.patch.object(catalog.time, "sleep"):
+            try:
+                return catalog.fetch("asha/one"), opened.call_count
+            except urllib.error.HTTPError as error:
+                return error.code, opened.call_count
+
+    def error(self, code):
+        return urllib.error.HTTPError("https://api.github.com", code, "", {}, None)
+
+    def test_a_short_problem_is_tried_again(self):
+        self.assertEqual(self.fetch(self.error(503), urllib.error.URLError("reset"), io.BytesIO(b"{}")), ({}, 3))
+
+    def test_it_stops_at_the_end(self):
+        self.assertEqual(self.fetch(*[self.error(503)] * 9), (503, 4))
+
+    def test_other_errors_are_not_tried_again(self):
+        self.assertEqual(self.fetch(self.error(404)), (None, 1))
+        self.assertEqual(self.fetch(self.error(403)), (403, 1))
 
 
 if __name__ == "__main__":

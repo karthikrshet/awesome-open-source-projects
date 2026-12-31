@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -45,6 +46,7 @@ HYPE = re.compile(
 )
 MIN_LENGTH, MAX_LENGTH = 30, 160
 MAX_AGE_DAYS = 730
+RETRY_AFTER = (2, 5, 15)  # seconds, when GitHub has a short problem
 
 
 def file_name(repo: str) -> str:
@@ -140,13 +142,19 @@ def fetch(repo: str) -> dict | None:
     )
     if os.environ.get("GITHUB_TOKEN"):
         request.add_header("Authorization", "Bearer " + os.environ["GITHUB_TOKEN"])
-    try:
-        with urllib.request.urlopen(request, timeout=20) as response:
-            return json.load(response)
-    except urllib.error.HTTPError as error:
-        if error.code == 404:
-            return None
-        raise
+    for wait in (*RETRY_AFTER, None):
+        try:
+            with urllib.request.urlopen(request, timeout=20) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            if error.code == 404:
+                return None
+            if wait is None or error.code < 500:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if wait is None:
+                raise
+        time.sleep(wait)
 
 
 def render(entries: list[dict], heading: str) -> str:
