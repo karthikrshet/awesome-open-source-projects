@@ -120,6 +120,7 @@ The [contributing guide](CONTRIBUTING.md) has all categories, the rules, and the
 
 Other curated lists from the same maintainer:
 
+- [awesome-tech-jobs-india](https://github.com/karthikrshet/awesome-tech-jobs-india) - Open AI, data and software jobs in India, updated every day.
 - [awesome-local-emulators](https://github.com/karthikrshet/awesome-local-emulators) - Tools that run clouds, databases, payments and AI APIs on your own machine.
 - [awesome-final-year-projects](https://github.com/karthikrshet/awesome-final-year-projects) - Projects that computer science students can run, study and build on.
 - [awesome-indian-language-ai](https://github.com/karthikrshet/awesome-indian-language-ai) - Speech, translation and language model tools for Indian languages.
