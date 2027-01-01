@@ -112,6 +112,14 @@ _No projects here yet. [Add yours](#add-your-project) and be the first._
 
 A check runs on your pull request and tells you if something needs a fix. After the merge, your project appears under [Community Projects](#community-projects) by itself. Do not edit this README by hand, because it is written from the files in [`projects/`](projects).
 
+**The rules in short**
+
+- Open source, maintained, and the install steps work.
+- The line is true, and it says if an account, a payment or a hosted service is needed.
+- Safe: no malware, no hidden instructions and no secret data collection.
+- Say if the project is yours.
+- No spam, no fake stars and no paid places. The [GitHub rules](CONTRIBUTING.md#github-rules) apply to everyone.
+
 The [contributing guide](CONTRIBUTING.md) has all categories, the rules, and the steps for the command line. If you prefer not to open a pull request, [open an issue](https://github.com/karthikrshet/awesome-open-source-projects/issues/new?template=add-a-project.md) with the link to your project.
 
 **[Back to top](#contents)**
