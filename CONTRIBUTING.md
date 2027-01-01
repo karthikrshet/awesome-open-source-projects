@@ -61,27 +61,74 @@ One file per project, in the folder `projects`. The name is the owner and the re
 | `learning` | Learning and Education |
 | `other` | Everything Else |
 
-## What gets accepted
+## Rules for a pull request
 
-- The repository is public and has an open source licence.
-- The README explains what the project does and how to run it.
-- The last change is less than two years old, and the repository is not archived.
-- It is your original project. Please do not add forks.
-- The description is true.
-- One project per pull request. You can open more than one.
+1. **Please star this repository.** It helps others to find the projects here. The star does not decide what gets accepted: every project is reviewed by the same rules.
+2. **Search first.** Look for the project in the folder `projects` and in the open pull requests.
+3. **One project per pull request,** with the title `Add your-repo`. Do not change other entries in it.
+4. **Say whose it is.** You may add a project that is not yours if it follows these rules.
+5. **AI tools are fine,** but read and test what you send. You answer for it.
+6. **Reply to the review.** A pull request without a reply for 30 days can be closed. You can open it again.
 
-You may add a project that is not yours if it follows these rules.
+## Rules for the project
 
-## What does not get accepted
+- It is public and has an open source licence.
+- It is maintained: the last change is less than 24 months old.
+- The README says what it does and how to install it, and the install steps work. Packages in these steps exist and belong to the project.
+- It has working code or finished content. No empty repositories, no plans, and no adverts for a closed product.
+- It is original work, or it says what it is based on and keeps that licence. Please do not add plain forks or copies of courses and books.
 
-- Malware, or tools made to harm, spy on or deceive people.
-- Repositories that are only an advert, or that do nothing without a paid account.
-- Copies of courses, books or other people's work.
+## Safety rules
 
-A star helps others find this list. It does not decide what gets accepted: every project is reviewed by the rules above.
+- No malware, no hidden instructions for AI tools, and no code that collects data secretly.
+- If it sends data to a server, the README says what it sends and where.
+- No real passwords, keys or personal data in the code or in the examples.
+- Projects about health, law or money name their sources and say that they do not replace a professional.
+- A skill, plugin or agent starts only for the job it is made for. It does not take over general requests, such as every image or every search.
+- It asks before it signs in, spends money, sends messages, deletes files or shares data.
+
+## GitHub rules
+
+Everyone here follows the [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) and the [Community Guidelines](https://docs.github.com/en/site-policy/github-terms/github-community-guidelines) of GitHub. In short:
+
+- **No spam.** No bulk pull requests, and no adverts in issues or comments.
+- **No fake activity.** No bought stars, no fake accounts and no automated starring.
+- **No false names.** Do not pretend to be a company, a maintainer or another person.
+- **No private information** about other people.
+- **Only share what you may share.** No stolen code, text, pictures or licence keys.
+- **No malware,** and nothing that helps to attack people or systems.
+- **Be respectful.** Criticise ideas, not people. No harassment and no discrimination.
+
+Comments that break these rules are hidden or deleted. People who go on are blocked, and serious cases are reported to GitHub.
+
+## Nobody can buy a place
+
+No payment, gift or favour gets a project into this list, keeps it there or moves it up.
+
+## What is checked before a merge
+
+1. The file, the category and duplicates.
+2. The licence, the last change and the install steps.
+3. The code, to see if it does what the description says.
+4. The safety rules, above all for tools that run on your computer.
+5. The automatic check on the pull request.
+
+If something is missing, you get a comment that says what to change. After the fix, reply in the pull request and it is reviewed again.
+
+## What gets removed
+
+- Archived or abandoned projects, and broken links.
+- Projects that close their source or lose their licence.
+- Projects that do not do what their description says.
+- Projects that become unsafe, or that turn into something else after a change of owner.
+- Entries that break the GitHub rules.
+
+Unsafe projects are removed at once. For everything else, the author can get an issue first and time to fix it. Removed projects can come back after the fix.
+
+These rules are for new entries. Older entries are brought in line step by step.
 
 ## Change or remove a project
 
-Edit or delete its file and open a pull request. If a project is broken, archived or not what it says, [open an issue](https://github.com/karthikrshet/awesome-open-source-projects/issues/new).
+Edit or delete its file and open a pull request. If a project is broken, unsafe or not what it says, [open an issue](https://github.com/karthikrshet/awesome-open-source-projects/issues/new).
 
 Do not edit the lists in README.md. They are written from the project files after every merge.
