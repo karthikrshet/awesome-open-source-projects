@@ -4,7 +4,7 @@ Everyone can add an open source project. You do not need to know Karthik, and yo
 
 ## Add your project in the browser
 
-1. Star this repository.
+1. Star this repository, and please follow the author, [karthikrshet](https://github.com/karthikrshet).
 2. [Open the ready-made form](https://github.com/karthikrshet/awesome-open-source-projects/new/main/projects?filename=your-name--your-repo.json&value=%7B%0A%20%20%22repo%22%3A%20%22your-name%2Fyour-repo%22%2C%0A%20%20%22description%22%3A%20%22One%20sentence%20on%20what%20it%20does%2C%20ending%20with%20a%20period.%22%2C%0A%20%20%22category%22%3A%20%22developer-tools%22%2C%0A%20%20%22added_by%22%3A%20%22your-name%22%2C%0A%20%20%22looking_for%22%3A%20%5B%22contributors%22%2C%20%22feedback%22%5D%0A%7D%0A). GitHub makes a copy of this repository for you.
 3. Change the file name and the five lines. The rules are below.
 4. Press **Commit changes**, then **Propose changes**, then **Create pull request**. Use the title `Add your-repo`.
@@ -63,7 +63,7 @@ One file per project, in the folder `projects`. The name is the owner and the re
 
 ## Rules for a pull request
 
-1. **Please star this repository.** It helps others to find the projects here. The star does not decide what gets accepted: every project is reviewed by the same rules.
+1. **Please star this repository.** It helps others to find the projects here. The star does not decide what gets accepted: every project is reviewed by the same rules. Please also follow the author, [karthikrshet](https://github.com/karthikrshet), to see new lists and updates. That is a request, not a condition.
 2. **Search first.** Look for the project in the folder `projects` and in the open pull requests.
 3. **One project per pull request,** with the title `Add your-repo`. Do not change other entries in it.
 4. **Say whose it is.** You may add a project that is not yours if it follows these rules.

@@ -6,6 +6,7 @@
 ## Checklist
 
 - [ ] I have starred this repository.
+- [ ] Optional: I follow the author, [karthikrshet](https://github.com/karthikrshet).
 - [ ] I read the rules in the contributing guide.
 - [ ] I added one file in `projects/`, and I did not edit README.md.
 - [ ] The project has an open source licence, and its last change is less than 24 months old.

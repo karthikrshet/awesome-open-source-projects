@@ -94,7 +94,7 @@ _No projects here yet. [Add yours](#add-your-project) and be the first._
 
 ## Add Your Project
 
-1. Star this repository.
+1. Star this repository, and please follow the author, [karthikrshet](https://github.com/karthikrshet).
 2. [Open the ready-made form](https://github.com/karthikrshet/awesome-open-source-projects/new/main/projects?filename=your-name--your-repo.json&value=%7B%0A%20%20%22repo%22%3A%20%22your-name%2Fyour-repo%22%2C%0A%20%20%22description%22%3A%20%22One%20sentence%20on%20what%20it%20does%2C%20ending%20with%20a%20period.%22%2C%0A%20%20%22category%22%3A%20%22developer-tools%22%2C%0A%20%20%22added_by%22%3A%20%22your-name%22%2C%0A%20%20%22looking_for%22%3A%20%5B%22contributors%22%2C%20%22feedback%22%5D%0A%7D%0A). GitHub makes a copy of this repository for you.
 3. Change the file name to `your-name--your-repo.json` in small letters, and fill in the five lines:
 
